@@ -1,0 +1,107 @@
+r 0 j 0 left 1 right 1 trials 0 admissible 0
+MAX 0 at 0
+r 1 j 0 left 1 right 36 trials 0 admissible 0
+MAX 0 at 0
+r 2 j 0 left 1 right 1 trials 0 admissible 0
+r 2 j 1 left 35 right 69 trials 0 admissible 0
+r 2 j 2 left 1621 right 34 trials 0 admissible 0
+MAX 0 at 0
+r 3 j 0 left 1 right 1 trials 0 admissible 0
+r 3 j 1 left 34 right 102 trials 0 admissible 0
+r 3 j 2 left 1587 right 629 trials 0 admissible 0
+MAX 0 at 0
+r 4 j 0 left 1 right 1 trials 0 admissible 0
+r 4 j 1 left 34 right 134 trials 0 admissible 0
+r 4 j 2 left 1553 right 19073 trials 0 admissible 0
+MAX 0 at 0
+r 5 j 0 left 1 right 1 trials 0 admissible 0
+r 5 j 1 left 31 right 152 trials 0 admissible 0
+r 5 j 2 left 1511 right 4455 trials 0 admissible 0
+r 5 j 3 left 36532 right 28326 trials 0 admissible 0
+r 5 j 4 left 1324 right 171 trials 0 admissible 0
+MAX 0 at 0
+r 6 j 0 left 1 right 1 trials 0 admissible 0
+r 6 j 1 left 31 right 182 trials 0 admissible 0
+r 6 j 2 left 1480 right 2022 trials 0 admissible 0
+r 6 j 3 left 34700 right 110777 trials 0 admissible 0
+r 6 j 4 left 141729 right 13503 trials 1 admissible 1
+MAX 176370585872794275351205834063481 at 16375805296118719578111
+r 7 j 0 left 1 right 1 trials 1 admissible 1
+r 7 j 1 left 30 right 206 trials 1 admissible 1
+r 7 j 2 left 1443 right 1595 trials 1 admissible 1
+r 7 j 3 left 29539 right 79337 trials 1 admissible 1
+r 7 j 4 left 318467 right 171491 trials 22 admissible 10
+MAX 3207314986548111726251839616862353 at 8833533329645705887743
+r 8 j 0 left 1 right 1 trials 22 admissible 10
+r 8 j 1 left 30 right 235 trials 22 admissible 10
+r 8 j 2 left 1413 right 808 trials 22 admissible 10
+r 8 j 3 left 27326 right 55740 trials 22 admissible 10
+r 8 j 4 left 390600 right 1136708 trials 126 admissible 95
+r 8 j 5 left 703766 right 354949 trials 249 admissible 163
+r 8 j 6 left 36374 right 6088 trials 251 admissible 165
+MAX 3207314986548111726251839616862353 at 8833533329645705887743
+r 9 j 0 left 1 right 1 trials 251 admissible 165
+r 9 j 1 left 29 right 256 trials 251 admissible 165
+r 9 j 2 left 1376 right 1008 trials 251 admissible 165
+r 9 j 3 left 24312 right 25798 trials 251 admissible 165
+r 9 j 4 left 429971 right 1166956 trials 412 admissible 282
+r 9 j 5 left 2462214 right 2644194 trials 2067 admissible 1103
+r 9 j 6 left 1000388 right 130860 trials 2162 admissible 1134
+MAX 5917078557932977720926069382122889 at 14683608282672803086335
+r 10 j 0 left 1 right 1 trials 2162 admissible 1134
+r 10 j 1 left 29 right 284 trials 2162 admissible 1134
+r 10 j 2 left 1347 right 1253 trials 2162 admissible 1134
+r 10 j 3 left 22956 right 22093 trials 2162 admissible 1134
+r 10 j 4 left 429971 right 833574 trials 2269 admissible 1221
+r 10 j 5 left 3458214 right 5973408 trials 8048 admissible 4933
+r 10 j 6 left 6684017 right 2267874 trials 12761 admissible 8206
+r 10 j 7 left 39722 right 35202 trials 12763 admissible 8207
+r 10 j 8 left 12410 right 3147 trials 12763 admissible 8207
+MAX 3543670676509925537482227245926977583 at 10578244968531469271039
+r 11 j 0 left 1 right 1 trials 12763 admissible 8207
+r 11 j 1 left 28 right 302 trials 12763 admissible 8207
+r 11 j 2 left 1310 right 1485 trials 12763 admissible 8207
+r 11 j 3 left 20773 right 13223 trials 12763 admissible 8207
+r 11 j 4 left 426845 right 705006 trials 12853 admissible 8271
+r 11 j 5 left 3602636 right 6154271 trials 18833 admissible 12151
+r 11 j 6 left 14979444 right 13325017 trials 71076 admissible 47032
+r 11 j 7 left 2891442 right 1971824 trials 73880 admissible 47978
+r 11 j 8 left 534370 right 79311 trials 73939 admissible 48005
+MAX 3543670676509925537482227245926977583 at 10578244968531469271039
+r 12 j 0 left 1 right 1 trials 73939 admissible 48005
+r 12 j 1 left 28 right 329 trials 73939 admissible 48005
+r 12 j 2 left 1282 right 1774 trials 73939 admissible 48005
+r 12 j 3 left 20338 right 18989 trials 73939 admissible 48005
+r 12 j 4 left 407767 right 561199 trials 74005 admissible 48055
+r 12 j 5 left 3680048 right 5616527 trials 79190 admissible 51678
+r 12 j 6 left 21535497 right 35148854 trials 294110 admissible 211416
+r 12 j 7 left 27999858 right 24318120 trials 538302 admissible 329515
+r 12 j 8 left 10013765 right 1749754 trials 548969 admissible 335712
+r 12 j 9 left 9341 right 8754 trials 548969 admissible 335712
+r 12 j 10 left 3225 right 2022 trials 548969 admissible 335712
+MAX 6887104876827668960111596133204317379 at 17346455548527314723775
+r 13 j 0 left 1 right 1 trials 0 admissible 0
+r 13 j 1 left 24 right 305 trials 0 admissible 0
+r 13 j 2 left 1205 right 1794 trials 0 admissible 0
+r 13 j 3 left 16478 right 22841 trials 0 admissible 0
+r 13 j 4 left 364086 right 486200 trials 47 admissible 43
+r 13 j 5 left 3397315 right 4149665 trials 3523 admissible 2765
+r 13 j 6 left 25729207 right 46426262 trials 321162 admissible 253700
+r 13 j 7 left 59352058 right 69950547 trials 1603542 admissible 1006947
+r 13 j 8 left 49590732 right 12544008 trials 1843968 admissible 1157081
+r 13 j 9 left 493747 right 416216 trials 1844142 admissible 1157136
+r 13 j 10 left 125322 right 45041 trials 1844151 admissible 1157138
+MAX 3080137130723035292894509424552707819 at 13091454019680436223999
+r 14 j 0 left 1 right 1 trials 0 admissible 0
+r 14 j 1 left 24 right 329 trials 0 admissible 0
+r 14 j 2 left 1181 right 2099 trials 0 admissible 0
+r 14 j 3 left 15282 right 8178 trials 0 admissible 0
+r 14 j 4 left 364086 right 401803 trials 57 admissible 49
+r 14 j 5 left 3397315 right 3557055 trials 2946 admissible 2462
+r 14 j 6 left 27978368 right 44543015 trials 374977 admissible 303321
+r 14 j 7 left 101967583 right 120043879 trials 3753471 admissible 2585030
+r 14 j 8 left 185330278 right 90562743 trials 8564117 admissible 5858274
+r 14 j 9 left 14931999 right 12355414 trials 8657477 admissible 5896260
+r 14 j 10 left 5138028 right 982338 trials 8662849 admissible 5898975
+r 14 j 11 left 366 right 799 trials 8662849 admissible 5898975
+MAX 8694444065325889347006455862956219791 at 18476923246787131211775

@@ -1,0 +1,206 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,booktabs,xcolor,fancyhdr}
+\usepackage[margin=.93in,top=1.02in,bottom=1in,headheight=23pt]{geometry}
+\definecolor{navy}{HTML}{152F4A}
+\definecolor{teal}{HTML}{006D65}
+\definecolor{slate}{HTML}{526579}
+\usepackage[colorlinks=true,urlcolor=teal,pdftitle={Short openings at the first coefficient crossing}]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3.5pt}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\renewcommand{\arraystretch}{1.18}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\sffamily\small\color{teal}\textbf{COLLATZ DYNAMICS}\quad / \quad FIRST CROSSING}
+\rhead{\small\sffamily\color{slate}21 DEC 2026}
+\lfoot{\small\sffamily\color{slate}Research note for independent review \enspace / \enspace Prepared for E. De Jes\'us}
+\rfoot{\small\sffamily\color{teal}\thepage\ \ / \ 6}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal}\leaders\hrule height .6pt\hfill}}
+\newcommand{\heading}[1]{{\color{navy}\sffamily\bfseries\LARGE #1}\par\vspace{3pt}}
+\newcommand{\sect}[1]{\par\vspace{5pt}{\color{teal}\sffamily\bfseries\large #1}\par}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\newcommand{\la}{\Lambda}
+\newcommand{\rh}{\rho}
+\newcommand{\lgp}{\log_2}
+\newcommand{\gap}{\mathcal L}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\stamp}[1]{{\small\sffamily\color{slate}#1}\par}
+\begin{document}
+\heading{Short openings at the first crossing}
+\stamp{Conditional deductions for the shortcut Collatz map \enspace / \enspace Working draft}
+\sect{1 \enspace What changes at 162 rises}
+A return to the starting value leaves no positive overshoot to cancel in the logarithm identity. One can instead bound the height after the first eight rises. The next six rises then fit inside a previously established height allowance for eleven. This saves three places in a long growth estimate. The saving suffices for a contradiction at 162, assuming the inputs on page 2.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}p{.28\linewidth}p{.64\linewidth}@{}}
+\toprule
+Scope & Sufficient inputs beyond the common assumptions\\\midrule
+Through 162 & Local eight-rise enumeration (page 4).\\
+Through 163 & Nine-rise endpoint estimate from [4], \S7.2, case A. This route can also cover 162 without the local search.\\
+164, strict overshoot & The same nine-rise estimate and cancellation at the initial value.\\
+164, exact return & Also the cycle-only seven-rise bound from [4] and two finite searches on page 6.\\\bottomrule
+\end{tabular*}
+\end{center}
+None of the deductions takes the entire 166-minimum cycle claim as a premise. The two computations imported from [4] for the higher thresholds still need separate verification. There is no assertion that all trajectories have a finite first crossing, or that divergence is excluded.
+
+\sect{2 \enspace Definitions and failure of descent}
+Use $T(x)=x/2$ on even inputs and $(3x+1)/2$ on odd inputs. For a positive integer $n>1$, let $k$ be the first positive time with $3^d<2^k$, where $d$ counts odd inputs. Assume this time exists and $y=T^k(n)\ge n$. Every nonempty proper prefix has multiplier $>1$, so its endpoint exceeds $n$. The first input is odd and the last is even. A rise is a maximal consecutive run of odd inputs.
+
+Index the $s$ rise starts by $x_0=n,\ldots,x_{s-1}$ and set $x_s=y$. Each block consists of $a_i$ odd steps followed by $b_i\ge1$ halvings, possibly ending partway through a descent in the final block. Put $c_i=1-(2/3)^{a_i}$ and $\Lambda=k\ln 2-d\ln 3$. Multiplication of the block identities gives
+\[
+ 2^{b_i}x_{i+1}+1=(3/2)^{a_i}(x_i+1),\qquad
+ \Lambda+\ln(y/n)=\sum_{i=0}^{s-1}\ln(1+c_i/x_i)<\sum_{i=0}^{s-1}1/x_i. \tag{1}
+\]
+If $y>n$, integrality gives $\ln(y/n)>\ln(1+c_0/n)$, so we may omit $i=0$ in the upper bound for $\Lambda$. If $y=n$ the orbit repeats, every intermediate value exceeds $n$ and the last block is complete. Only this branch may use cycle-only estimates.
+
+\sect{A separate check on the 152-rise count}
+The earlier five-connection program rounded each contribution upward to six decimal places. Replacing those upper bounds by exact rational comparisons gives 563,233 surviving leaves and 126,363 distinct seeds. The rounded search retained six more leaves and ten more seeds. All ten extra seeds descend within 51 steps. Both lists have maximum first descent time 230. This checks the discrepancy in the candidate counts, independently of the wider argument here. It does not certify the original reduction to five connections.
+\newpage
+\heading{Arithmetic inputs and the block estimate}
+\sect{3 \enspace Common assumptions for the wider route}
+Take $s\le164$. As in the earlier audit, use the failed-crossing lower bound $n>N=28\cdot10^{18}$ and the linear form bound $\Lambda\ge k^{-13.3}$ in their applicable ranges [1]. Assume the path-record property of
+\[
+ R=2358909599867980429759,\qquad
+ B=494114680693632162318569565806744468898092
+\]
+from [2]. The script reproduces this peak from $R$. It assumes that all smaller starts stay below the peak. If $n\le R$, each rise has $3^{a_i}\le B+1<3^{88}$, hence $d\le14268$. The arithmetic gap at this cap exceeds $164/N$, contrary to (1). Thus $n>R$.
+
+\textbf{Initial height.} Write $H(x)=\log_2(x+1)$, $A=317/200$ and $G(t)=\sum_{j<t} A^j$ for $j\ge0$. Since $x_{i+1}\ge n>N$, the log correction in replacing $2^{b_i}x_{i+1}+1$ by $2^{b_i}(x_{i+1}+1)$ is at most $\log_2(1+1/N)<A-\log_2 3$. Thus
+\[
+ a_i\le H(x_i),\qquad H(x_{i+1})< H(x_i)+0.585a_i-b_i < A H(x_i). \tag{2}
+\]
+A piece of $t$ blocks from height at most $h$ costs at most $C(h,t)=\ceil{hG(t)}$ odd inputs. The last input is even, so $k=\ceil{d\log_2 3}\le2d$. If $2^j\le d<2^{j+1}$, (1) gives $H(n)<8+13.3(j+2)$. Its product with $G(164)$ is below $2^j$ at $j=150$ and grows by a factor below two thereafter. Thus $d<2^{150}$. The gap at $2^{150}$ times $2^{191}-1$ exceeds 164, forcing $H(n)<191$. For $s\le2$, $d\le C(191,2)=494$ already contradicts (1).
+
+\textbf{Universal block inputs.} Assume the ordered bounds in the earlier audit [3] for 146 rises at starting heights 191 and 80, respectively,
+\[
+ D_1=127332079089113630849,\qquad D_2=812889847168844958.
+\]
+Specifically, assume the $D_2$ list starts with $B_7(80)\le109$, $B_4(138)\le156$, where $B_r(h)$ bounds the total odd count of $r$ rises starting at an odd $x<2^h$. Its remaining 135 rises must cost at most $D_2-265$ from any height below $80-11+0.585(265)=224.025$. Assume this applies to partial pieces as well. Also assume the universal $B_6(136)\le165$ from [4]. These are numerical premises. The ordered source lists and their underlying searches were not replayed here.
+
+\textbf{Last rise.} Use $J=10^9$ if a piece ends at $z<2^{137}$. Write $z=2^eu$ with $u$ odd. Then $3^a\mid 2^{b+e}u+1$ and $\ell=b+e<2^{152}$. For $u=1$ use lifting the exponent. Otherwise $2,-1/u$ are multiplicatively independent 3-adic units. With $D=1$, $g=2$, log heights $2,137$ and exponents $\ell,1$, [5, Thm.~3] gives $a\le72(160)^2(2)(137)/(\ln3)^4<J$. Indeed $b'=\ell/137+1/2$ and all terms in the maximum are below 160.
+\newpage
+\heading{How many starts can be small?}
+\sect{4 \enspace Splitting a failed crossing}
+A row $(h,r,D)$ controls the first $r$ rises within cost $D$. Write $E(t)=D$ for $t\le r$. For $t\ge r$ use $E(t+1)=E(t)+h-t+\ceil{0.585E(t)}$ by (2). The rows below use strict cutoffs on start values. In the last row 77 rounds up only for extending the cost.
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}\toprule
+Cutoff & Row & How it is obtained\\\midrule
+$U=2^{136}-1$ & $(136,139,D_2)$ & Use row two first. $136-4+0.585(156)=223.26$.\\
+$M=2^{80}-1$ & $(80,146,D_2)$ & Original list.\\
+$W=3\cdot2^{75}-1$ & $(77,148,D_2+9)$ & Start below height $76.6$. Use 7 then 6.\\\bottomrule
+\end{tabular}
+\end{center}
+For $W$, the heights after 7 and 13 are below $133.365$ and $223.89$, respectively. Hence the same 135-rise tail works. Each opening changes the cost and the available height separately.
+
+If at least $m$ starts lie below a cutoff, select $m$ including $n$, cutting immediately before each later selected start. Let $S\ge s$ and $m\ge2$. If the longest length is at most $r$, charge it $D$ and each other piece $C(h,\lfloor(S-m+2)/2\rfloor)$. Otherwise its length is at most $S-m+1$. Its last rise ends below $2^{137}$ since $y<2n$ by (1) and $n<U$. Charge $E(S-m)+J$ for this piece and $C(h,S-r-1)$ for each other piece. Use the larger applicable total. For one piece use $E(S-1)+J$.
+
+\sect{5 \enspace The first comparison}
+For a positive odd-count cap $D$, bracket $\log_2 3$ strictly between $p/q$ and $P/Q$ with $Pq-pQ=1$ and $q,Q\le D<q+Q$. Then $(k,d)=a(P,Q)-b(p,q)$ for integers $a\ge1$, $b\ge0$, as $b<0$ would give $d\ge Q+q$. Thus $\Lambda\ge P\ln 2-Q\ln 3$. The script bounds both logs using $\ln((1+t)/(1-t))=2\sum_{j\ge0}t^{2j+1}/(2j+1)$ for $t=1/3,1/2$. After 200 terms the remainder is at most $2t^{401}/(401(1-t^2))$.
+
+At $S=164$ the extended $D_1$ row gives $M\Lambda>0.48248$, hence $n<U$. Twenty-two $U$ starts give $R\Lambda>357$, impossible. If there are at most two $U$ starts, (1) forces $H(n)<83$. But $B_2(83)\le87$ then forces $H(x_1),H(x_2)<136$, giving three. To check that bound write $n+1=2^at$. A score of at least 88 requires $t\equiv(1-2^b)3^{-a}\pmod{2^{b+88-a}}$. For all $1\le a\le83$, $1\le b\le166$, the least residue exceeds $2^{83-a}$. This covers every $b$ since $3^at\le3^{83}$.
+
+Three $U$ starts give $M\Lambda>54$, forcing $n<M$ since there are at most 21. Nine $M$ starts give $R\Lambda>23.88$, exceeding $21+164R/U$. Consequently
+\[
+ 0.20996<R\Lambda<8+13R/M+143R/U<8.03. \tag{3}
+\]
+The lower bound comes from the $M$ row at 164. Retaining the count of 21 here is important.
+\newpage
+\heading{An independent opening for 162}
+\sect{6 \enspace Three levels of restriction}
+For each $S$ the table gives the maximum permitted count of starts below each cutoff. Taking one more in any cell and applying the split on page 3 gives $R\Lambda>8.030764$, violating (3). These are nested counts, so a bound on (1) uses differences of successive columns.
+\begin{center}
+\begin{tabular}{@{}rrrr@{}}\toprule
+Rise cap $S$ & Below $W$ & Below $M$ & Below $U$\\\midrule
+162 & 1&3&10\\
+163 & 2&4&11\\
+164 & 3&5&12\\\bottomrule
+\end{tabular}
+\end{center}
+
+Take $s\le162$ and $V=2^{76}-1<W$. If $n\ge2^{74}-1$, then
+\[
+ R\Lambda<\frac{R}{2^{74}-1}+\frac{2R}V+\frac{7R}M+\frac{152R}U<0.202.
+\]
+Therefore $H(n)<74$ and the other starts are at least $V$. For each potential cut at $3\le j<s$ with $x_j<M$, charge the first $j$ rises using the $W$ row, and the last $s-j$ using $M$. Each piece of length $t$ costs at most $\min(C(h,t),E(t-1)+J)$. Substitution at $S=162$ for all 159 positions gives $d\le204353884729297094139$ and $R\Lambda>8.03$. Thus $H(x_j)\ge80$ at rise starts $j\ge3$. For $s\le8$ use $C(74,8)$ directly.
+
+\sect{7 \enspace A finite search over parity changes}
+The supplied \texttt{eight/} program checks the following implication for odd positive starts, counting complete blocks from $x_0$.
+\[
+ H(x_0)\le74,\quad H(x_1),H(x_2)\ge76,\quad
+ \min_{3\le i\le6} H(x_i)\ge80\quad\Longrightarrow\quad H(x_8)<133.5.
+\]
+A violation forces $H(x_7)>84$ and at least 102 odd inputs, since $74+101(0.585)<133.5$. The first 101 parity bits thus have at most 14 changes. For change dates $t_j$, the inverse residue of the start modulo $2^{101}$ is
+\[
+ -1+\sum_j(-1)^{j-1}2^{t_j}3^{-A(t_j)},\qquad
+ A(t)=\#\{\text{odd inputs before time }t\}.
+\]
+The search joins two lists of changes and directly iterates the surviving candidates. Its coverage argument and controls appear in \texttt{eight/README.md}. Of 11,055,969 trial pairs, 7,391,825 passed the start filters. Multiplicities are included. None gave a violating endpoint.
+
+\textbf{Contradiction.} For a complete six-block continuation the next six rises give height strictly below $133.5-6+0.585(165)=224.025$. Appending 135 rises gives the row $(74,149,D_2+C(74,8)-100)$. Shorter prefixes are bounded by truncation or the crude opening cost. With the last rise removed and charged separately, the resulting cap is $204353884729298299958$, giving $R\Lambda>8.03$. This excludes equality and strict overshoot under the common inputs and the local search.
+\newpage
+\heading{A nine-rise estimate and the next case}
+\sect{8 \enspace What is required from the external census}
+Let $L=33102651144609395465722<2^{75}$. We now assume the reported Case A search from [4, \S7.2] in the following form, with indexing starting at zero.
+\[
+ \text{Odd }x_0\le L \quad\Longrightarrow\quad x_9<2^{130}
+ \quad\text{after nine complete blocks}. \tag{4}
+\]
+The paper states that its endpoint searches apply to arbitrary odd starts under the indicated cap. This universality matters for an overshoot. Only $H(x_9)\le130$ follows from (4). Equality in this last inequality is harmless. No cycle theorem is used to obtain (4) in this deduction. Its source computation has not been rerun here.
+
+Apply the universal six-rise bound at height 136. It gives
+\[
+ H(x_{15})<130-6+0.585(165)=220.525<224.025.
+\]
+The first nine rises cost at most $C(75,9)=7966$. Thus the first 15 cost at most 8131, followed by the same 135-rise tail. This yields the row $(75,150,D_2+7866)$ for $x_0\le L$. A piece of at most nine rises uses the crude bound directly. A piece ending within the next six uses the full universal six-rise bound. For longer pieces all nine blocks are complete before (4) is used.
+
+\sect{9 \enspace Two conclusions from the same comparison}
+\textbf{At most 163 rises.} Suppose $n>L$. By the second row of the table on page 4, the reciprocal sum has at most two starts below $W$, four below $M$, and eleven below $U$. Filling the lowest available ranges first gives
+\[
+ R\Lambda<2R/L+2R/W+7R/M+152R/U<0.198.
+\]
+This contradicts (3), so $n\le L$. Charging the last rise separately gives $d\le204353884729299067485$, and hence $R\Lambda>8.03$, again impossible.
+
+\textbf{At 164 rises with strict overshoot.} Omit the first start using (1). Because $n$ is least, the counts of remaining starts are at most two, four and eleven in the same nested ranges. If every remaining start exceeded $L$, the identical $0.198$ estimate would hold. We therefore have a second start at most $L$. Cut there. Both pieces start within (4), the longer has at most 163 rises, and the two-piece bound on page 3 gives $d\le204353884729299118441$. Again $R\Lambda>8.03$.
+
+\textbf{What is left without a cycle-only bound.} At 164 with $y=n$, cancellation fails. If $n\le L$, the new row gives $d\le323900907295354021877$. If $n>L$, use the original $M$ row and $R\Lambda<0.270$ from the three nested counts. The neighboring-fraction calculation in \texttt{verify.py} reduces both cases to the pair
+\[
+ (k,d)=(325919355854421968365,\;205632218873398596256).
+\]
+In each case $b>0$ would exceed the allowed gap. Either $d<2Q$ or $R\Lambda$ is below twice the first positive gap. Thus $a=1$ in the notation on page 3. This reduction alone gives no contradiction.
+\newpage
+\heading{An additional test for a 164-rise return}
+\sect{10 \enspace A premise that requires a separate certificate}
+Now assume $y=n$ and the independent inequality $B_7^{\rm cyc}(131)\le179$ quoted in [4, \S7.2]. It must hold for any relevant cycle start below $2^{131}$, without assuming the desired cycle exclusion. It is used only on this page. Every state in this putative cycle exceeds $R$.
+
+\textbf{Finite tests.} For seven rises from height at most $h$, with total odd count $S\le K$, let $A_i$ count odd inputs through rise $i$ and $B_i=b_1+\cdots+b_i$ count subsequent even steps through block $i$, using one-based indices here. If final height is at least $T_0$, (2) forces $B_6\le h+0.585K-T_0-1$ and $S\ge a_*=\ceil{(T_0-h+B_6+1)/0.585}$. Set $B_0=0$. Telescoping the inverse odd runs gives
+\[
+ x_0+1\equiv-\sum_{i=1}^6 2^{B_{i-1}}(2^{b_i}-1)(2/3)^{A_i}
+ \pmod{2^{a_*+B_6}} .
+\]
+The seventh endpoint term vanishes at this precision. The modulus exceeds $2^h$. The two lists of triples in \texttt{seven/} cover all $1\le A_1<\cdots<A_6<K$. A direct residue test and forward iteration remove surplus matches.
+\begin{center}\small
+\begin{tabular}{@{}rrrrrr@{}}\toprule
+$h$ & $K$ & $T_0$ & Descent patterns & Candidate seeds & Actual high endpoints\\\midrule
+77&109&126.300&1716&26&3\\
+130&179&224.025&84&0&0\\\bottomrule
+\end{tabular}
+\end{center}
+All 26 seeds reach $R$ or below within 498 steps. Thus the first row rules out high endpoints on this cycle only. In particular three ordinary starts really attain the high endpoint condition.
+
+\sect{11 \enspace Applying both tests}
+Let $W'=2^{77}-1$. From a start below $W'$ the first test gives height below $126.3$. The next seven rises give height below $126.3-7+0.585(179)=224.015$. The row $(77,149,D_2+23)$ now applies. Three starts below $W'$ yield $R\Lambda>8.03$ by splitting. Consequently if $n>L$, then
+\[
+ R\Lambda<2R/L+3R/W'+7R/M+152R/U<0.204,
+\]
+which contradicts (3). Hence $n\le L$. Apply (4), then the second test. After 16 rises the height is below $224.025$, giving the row $(75,151,D_2+7880)$. With $J$ the final cap is $204353884729299070530$. Its scaled gap exceeds $8.03$, the desired conditional contradiction.
+
+\sect{Sources and review priorities}
+{\small
+[1] \href{https://arxiv.org/abs/2502.00948}{Rozier and Terracol, arXiv:2502.00948}, Cor.~5.4 and Prop.~6.3 as in the earlier audit.\\
+{[2]} \href{https://doi.org/10.1007/s11227-025-07337-0}{Ba\v rina, 2025, \S6} and \href{https://pcbarina.fit.vut.cz/path-records.htm}{path records, row 97}.\\
+{[3]} Ordered inputs as supplied in the prior audits of \href{https://rstation.ai/problems/collatz/papers/421}{rStation 421}. Check the actual lists first.\\
+{[4]} \href{https://rstation.ai/problems/collatz/papers/206}{u/freelan\_lab, rStation 206 v1}, \S\S2, 4.7, 7.2, 9--10. Check (4) and the cycle cap separately.\\
+{[5]} \href{https://irma.math.unistra.fr/~bugeaud/travaux/logpadicdef.pdf}{Bugeaud and Laurent, Thm.~3}, explicit two-logarithm estimate.}
+\end{document}
+

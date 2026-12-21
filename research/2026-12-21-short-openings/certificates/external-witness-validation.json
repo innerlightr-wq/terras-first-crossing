@@ -1,0 +1,68 @@
+{
+  "certificate_contents": [
+    {
+      "file": "B5_140_ge160.summary.jsonl",
+      "count": 12,
+      "max_score": 162,
+      "max_steps_below_2pow71": 1134,
+      "sha256": "2dae2c2d7a3cc8988894b565222f8216df3ce5b41336dc45087e519b8463b0a8"
+    },
+    {
+      "file": "B5_229_ge252.summary.jsonl",
+      "count": 14,
+      "max_score": 254,
+      "max_steps_below_2pow71": 2019,
+      "sha256": "e6811e26e76b404219017ca093d49e31f3f99d8af026ada6e9dd2ffb8c1a693d"
+    },
+    {
+      "file": "B5_240_ge262.summary.jsonl",
+      "count": 62,
+      "max_score": 266,
+      "max_steps_below_2pow71": 2029,
+      "sha256": "ee36a73bd789abe7b30aa4f32b8308f660eb9a62af58079fbd52b1c80a3bb294"
+    },
+    {
+      "file": "B5_370_ge395.summary.jsonl",
+      "count": 39,
+      "max_score": 400,
+      "max_steps_below_2pow71": 3044,
+      "sha256": "76fca58175cf2dee0a722b6d34f6613816e175a9d74913e7db9a896e4d749882"
+    },
+    {
+      "file": "B5_72_ge87.summary.jsonl",
+      "count": 57,
+      "max_score": 91,
+      "max_steps_below_2pow71": 427,
+      "sha256": "f77888a6ebb6971a71fbf4d24b71bf23fc4f7fe69f0a98a00f3a620fcd9e0c4e"
+    },
+    {
+      "file": "B5_82_ge98.summary.jsonl",
+      "count": 57,
+      "max_score": 106,
+      "max_steps_below_2pow71": 510,
+      "sha256": "a7ff212dcaf8f4024cbfcb1a741e5985880c444d2cfb0d196e449b8e8dc52a2a"
+    },
+    {
+      "file": "B6_136_ge158.summary.jsonl",
+      "count": 192,
+      "max_score": 165,
+      "max_steps_below_2pow71": 1144,
+      "sha256": "9266340ed3ca4f7fd16192d0293584a7c1f1333f0c36df38fecab332b8751173"
+    },
+    {
+      "file": "B7_80_ge107.summary.jsonl",
+      "count": 6,
+      "max_score": 109,
+      "max_steps_below_2pow71": 405,
+      "sha256": "da7ab14493890de80558d3eb766e399e0d49fed867e977aa13e7d80930715c69"
+    },
+    {
+      "file": "d_eighth_r9_N75_ge110.summary.jsonl",
+      "count": 2,
+      "max_score": 110,
+      "max_steps_below_2pow71": 339,
+      "sha256": "7827d7c8e522aa06b44c7c5d88e8274068896bb35b112a45366dd765d67155f1"
+    }
+  ],
+  "claim": "Listed witnesses checked; completeness and pruned production searches remain imported."
+}

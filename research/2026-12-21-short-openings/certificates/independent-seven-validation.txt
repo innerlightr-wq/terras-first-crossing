@@ -1,0 +1,5 @@
+{"h": 14, "k": 21, "t_milli": 18000, "modular_records": 31, "distinct_seeds": 28, "actual_high": 4, "seconds": 1.867}
+{"h": 144, "k": 169, "t_milli": 234000, "modular_records": 224, "distinct_seeds": 216, "actual_high": 28, "seconds": 0.567}
+{"h": 77, "k": 109, "t_milli": 126300, "modular_records": 26, "distinct_seeds": 26, "actual_high": 3, "seconds": 0.039}
+{"h": 130, "k": 179, "t_milli": 224025, "modular_records": 0, "distinct_seeds": 0, "actual_high": 0, "seconds": 0.0}
+PASS: independent sorted-interval seven-block checks; external score caps remain assumptions.

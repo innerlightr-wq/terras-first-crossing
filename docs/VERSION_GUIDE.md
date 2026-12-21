@@ -1,8 +1,16 @@
 # Version guide: Hexagon, Zenodo, and local packages
 
-Checked 23 November 2026. The **Hexagon**, **Zenodo**, and **local package** version labels are separate histories. Do not infer that a file named `r2` is byte-identical to a PDF labeled `v2` on another platform.
+Historical mapping checked 23 November 2026; updated 21 December 2026. The **Hexagon**, **Zenodo**, and **local package** version labels are separate histories. Do not infer that a file named `r2` is byte-identical to a PDF labeled `v2` on another platform.
 
-## Canonical public manuscripts
+## 21 December 2026 review branch
+
+The current checked 81-run sources are [Hexagon 2611.00459v4](https://hexagonmath.org/2611.00459v4) and [Zenodo 24542488](https://doi.org/10.5281/zenodo.24542488), the November 25 revision (Zenodo version index 4). They are **not byte-identical**: Hexagon PDF SHA256 `b123ce8293c8651caf95eef1f1e6ede4f6ed15b41f18f9c24b00b49be63a7733`; Zenodo PDF SHA256 `49654284e0f8452ec316c4b4aad8978acc567d688931c49956b0a08946284270`. Extracted text agrees after removing whitespace and the Hexagon identifier watermark. This is text agreement, not file equivalence.
+
+The repository's `manuscript/`, historical r2/r3 packages, freeze tag and pinned verifiers remain unchanged. The December [research update](../research/2026-12-21-short-openings/README.md) lives separately and has no release version or DOI. Franklin Loeb Jr.'s earlier review covers the 81-run work and its stated later §6/Proposition 14 scope, not these December extensions. Source locators and retrieval hashes are in the new [source ledger](../research/2026-12-21-short-openings/SOURCES.md).
+
+The following tables retain the older mapping and metadata observations as historical evidence; “v2”, “v3” and internal “r2” belong to distinct histories.
+
+## Historical public manuscripts
 
 | Venue | Version | Manuscript / status |
 |---|---|---|
@@ -10,7 +18,7 @@ Checked 23 November 2026. The **Hexagon**, **Zenodo**, and **local package** ver
 | Hexagon Math | **[2611.00459v2](https://hexagonmath.org/2611.00459v2)** | **[Official 12-page PDF](https://hexagonmath.org/pdf/2611.00459v2)**; the actual PDF's abstract and Theorem 8 state **81 maximal odd runs**, so a counterexample would need **at least 82** |
 | Zenodo | [v1](https://doi.org/10.5281/zenodo.24231556) | Initial release |
 | Zenodo | [v2](https://doi.org/10.5281/zenodo.24238605) | Historical attribution revision |
-| Zenodo | **[v3](https://doi.org/10.5281/zenodo.24247351)** | Latest Zenodo release; 81-run theorem; 12-page PDF |
+| Zenodo | **[v3](https://doi.org/10.5281/zenodo.24247351)** | Historical repository release; 81-run theorem; 12-page PDF |
 | GitHub | [`manuscript/note.pdf`](../manuscript/note.pdf) | 12-page, 81-run manuscript; matches the recorded Zenodo v3 checksum in the root README |
 
 Hexagon's **v2 webpage abstract** still describes **75** runs as checked on 23 November 2026, while the **v2 PDF itself states 81**. For the mathematical statement and verification target, consult the PDF, not the short HTML abstract. This appears to be a public metadata/text mismatch, not a change to the theorem as printed in the v2 PDF. The [Hexagon source-file listing](https://hexagonmath.org/src/2611.00459v2/files) is also available.

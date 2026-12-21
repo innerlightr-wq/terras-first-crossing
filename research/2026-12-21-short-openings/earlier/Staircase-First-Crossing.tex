@@ -1,0 +1,104 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,booktabs,xcolor,fancyhdr}
+\usepackage[margin=.93in,top=1.02in,bottom=1in,headheight=23pt]{geometry}
+\definecolor{navy}{HTML}{152F4A}
+\definecolor{teal}{HTML}{006D65}
+\definecolor{slate}{HTML}{526579}
+\usepackage[colorlinks=true,urlcolor=teal,pdftitle={Staircase jumps at the first crossing}]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3.5pt}
+\setlength{\abovedisplayskip}{3.5pt}
+\setlength{\belowdisplayskip}{3.5pt}
+\renewcommand{\arraystretch}{1.18}
+\pagestyle{fancy}\fancyhf{}
+\lhead{\sffamily\small\color{teal}\textbf{COLLATZ DYNAMICS}\quad / \quad FIRST CROSSING}
+\rhead{\small\sffamily\color{slate}21 DEC 2026}
+\lfoot{\small\sffamily\color{slate}Research note for independent review \enspace / \enspace Prepared for E. De Jes\'us}
+\rfoot{\small\sffamily\color{teal}\thepage\ \ / \ 2}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{teal}\leaders\hrule height .6pt\hfill}}
+\newcommand{\heading}[1]{{\color{navy}\sffamily\bfseries\LARGE #1}\par\vspace{3pt}}
+\newcommand{\sect}[1]{\par\vspace{3.5pt}{\color{teal}\sffamily\bfseries\large #1}\par}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\newcommand{\la}{\Lambda}
+\newcommand{\rh}{\rho}
+\newcommand{\lgp}{\log_2}
+\begin{document}
+\heading{Staircase jumps at the first crossing}
+\textbf{Which variable produces the steps?} Count all odd inputs up to a first crossing and call their number $d$. Count the maximal runs of odd inputs separately, writing $s$ for that number. The record jump of the L\'opez--Stoll function $F^*$ is a staircase in the allowance $d\le D$. An upper bound for the overshoot in terms of $s$ answers a different question.
+
+\sect{1 \enspace The size of a jump}
+Let $c=\log_3 2$. On $0<x<c$, Lemma 2.3 and equation (4) of [1] give
+\[
+ F^*(x)=\sum_{j\ge1}3^{j-1}2^{-\lceil j/x\rceil}.
+\]
+At a reduced fraction $p/q<c$ the formula follows by repeating the rational period. Approaching from below, only $j=mp$ change their limiting term. At those indices the ceiling drops from $mq+1$ to $mq$. The series at $p/q$ dominates from the left, so
+\[
+ J(p/q):=F^*(p/q)-F^*((p/q)^-)
+   =\sum_{m\ge1}\frac{3^{mp-1}}{2^{mq+1}}
+   =\frac{1}{6(\exp(q\ln2-p\ln3)-1)}.
+\]
+This is the magnitude of the correction in [1, (3)]. $F^*$ itself increases strictly [2]. Literal plateaus arise when we keep only the largest jump available to date.
+
+\sect{2 \enspace The exact relation to the Terras bound}
+For $D\ge1$ define $L(D)=\min\{k\ln2-d\ln3>0:1\le d\le D,\ k,d\text{ integers}\}$. For each $d$, the smallest permitted $k$ is $\lceil d\log_2 3\rceil$. At a first coefficient crossing this is automatic because the last step is even. A minimizing pair is coprime, since dividing by a common factor would give a smaller positive gap. Consequently
+\[
+ \boxed{\displaystyle\max_{\substack{0<p/q<c,\ (p,q)=1\\ p\le D}}J(p/q)
+        =\frac{1}{6(\exp(L(D))-1)}.}
+\]
+Here $p$ counts odd inputs, even though it is the denominator in the reciprocal slope $q/p$. This identity concerns the arithmetic optimization before imposing any restriction on the number of runs or the final value.
+
+\sect{3 \enspace The threshold in the 152-rise audit}
+For $N=28\cdot10^{18}$, two consecutive plateaus are as follows. Gap values are truncated.
+\begin{center}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrr@{}}
+\toprule
+First $D$ on plateau & Last $D$ on plateau & $N L(D)$\\\midrule
+130\,441\,933\,147\,714\,940 & 397\,560\,349\,370\,386\,782 & 50.211590\\
+397\,560\,349\,370\,386\,783 & 4\,640\,282\,259\,296\,926\,455 & 4.247225\\\bottomrule
+\end{tabular*}
+\end{center}
+The maximum jump grows by a factor between $11.8222$ and $11.8223$. A cap near $5.13\cdot10^{17}$ lies on the second plateau. Lowering it to $4.00\cdot10^{17}$ gives exactly the same gap bound. To regain the first plateau one needs $D<397\,560\,349\,370\,386\,783$.
+\newpage
+\heading{One possible slope, many possible words}
+\sect{4 \enspace What the six- and seven-start cases would force}
+Use the shortcut map $T(x)=x/2$ for even inputs and $(3x+1)/2$ for odd inputs. This deduction is conditional on the following explicit premises, drawn from the reported branches of the 152-rise audit. The underlying branch reductions are not proved here.
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item $n>N$, the finite first crossing has $s\le152$ rises, and $T^k(n)=n+1$.
+\item Among the rise starts $x_i$, at most seven, including $x_1=n$, are below $M=2^{80}-1$.
+\item $d<664\,678\,765\,593\,058\,626$. The reported caps near $5.13\cdot10^{17}$ would suffice.
+\end{itemize}
+Write $\Lambda=k\ln2-d\ln3$ and $c_i=1-(2/3)^{a_i}$ for the length $a_i$ of rise $i$. The rise product [3, (1)] gives $\Lambda+\ln(1+1/n)=\sum_i\ln(1+c_i/x_i)$. Since $c_1<1$, dropping the first term against the endpoint gives
+\[
+ 0<N\Lambda<N\sum_{i=2}^s1/x_i\le6+152N/M<6.004,
+\]
+using $x_i\ge n$ at every proper prefix. Take the integers
+\[
+ \begin{aligned}
+ (P,Q)&=(630118245525664765,\ 397560349370386783),\\
+ (p,q)&=(423372672964960618,\ 267118416222671843).
+ \end{aligned}
+\]
+We have $p/q<\log_2 3<P/Q$, $Pq-pQ=1$, and $d<Q+q$. Therefore
+$(k,d)=a(P,Q)-b(p,q)$ with integers $a\ge1$, $b\ge0$. Indeed $a=kq-dp>0$ and $b=kQ-dP$ cannot be negative, since then $d\ge Q+q$. Exact logarithm enclosures give
+\[
+ N\Lambda=aN(P\ln2-Q\ln3)+bN(q\ln3-p\ln2)>4.247225a+45.96436b.
+\]
+Only $a=1,b=0$ is possible. \textbf{Both branches therefore force $(k,d)=(P,Q)$.}
+
+\sect{5 \enspace The missing information is the order of the inputs}
+The upper mechanical period of slope $Q/P>1/2$ starts with a one and ends with a zero. Every zero is isolated, so it has $P-Q=232\,557\,896\,155\,277\,982$ odd runs. A 152-rise candidate must arrange the same totals very differently. Even at small scale, seeds 15 and 59 both cross at $(k,d)=(7,4)$ with words $1111000$ and $1101100$, respectively.
+
+For an actual crossing word $w$ let $\varphi(w)=\sum_{i=0}^{d-1}3^{d-1-i}2^{u_i}$, with zero-based one positions $u_i$. At the forced pair, the endpoint equation is exactly
+\[
+ \varphi(w)=2^P+(2^P-3^Q)n .
+\]
+The staircase fixes the powers. It does not supply the required positive integer or the order of its digits. No existence, universal exclusion or novelty claim follows.
+
+{\small
+[1] \href{https://hexagonmath.org/pdf/2612.01479v1}{E. De Jes\'us, L\'opez--Stoll staircases, \S2}.
+[2] \href{https://math.colgate.edu/~integers/j13/j13.pdf}{L\'opez--Stoll (2009), Def.~28}.
+[3] \href{https://rstation.ai/problems/collatz/papers/421}{rStation 421 v2, \S\S2--4}.\\
+\texttt{verify\_staircase.py} checks the brackets, logarithm bounds, plateau endpoints and small cases.
+}
+\end{document}

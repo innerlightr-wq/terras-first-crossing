@@ -1,0 +1,17 @@
+{
+  "rounded": {
+    "count": 126373,
+    "sha256": "2bef023a75854e4864a23b10e8e89081cccad957a16c179c25a2f7156247e8e8",
+    "max_drop": 230
+  },
+  "exact": {
+    "count": 126363,
+    "sha256": "a8e7087f0fd41f50ea6bc57362ca1cea67ea9cb4bc53ad3fe77e16d1ef3d2fb2",
+    "max_drop": 230
+  },
+  "extras": {
+    "count": 10,
+    "sha256": "0eccee81dcbf521d0fbaf044360028e44c5df1baca35ea1b74de77e8eabdcbf2",
+    "max_drop": 51
+  }
+}

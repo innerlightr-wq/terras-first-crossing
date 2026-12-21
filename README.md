@@ -3,7 +3,9 @@
 Supporting material for the manuscript of the same name (Elias De Jesús, ORCID
 [0009-0007-0190-9143](https://orcid.org/0009-0007-0190-9143)).
 
-**Status: 81-run theorem available as [Hexagon Math v2](https://hexagonmath.org/2611.00459v2) and [Zenodo v3](https://doi.org/10.5281/zenodo.24247351).** See the [version guide](docs/VERSION_GUIDE.md) for exact PDF/package mappings and verification scope.
+**Published baseline: 81-run theorem; current checked sources are [Hexagon Math v4](https://hexagonmath.org/2611.00459v4) and [Zenodo 24542488](https://doi.org/10.5281/zenodo.24542488). Repository manuscript files remain the historical v3 artifacts.** See the [version guide](docs/VERSION_GUIDE.md) for exact PDF/package mappings and verification scope.
+
+**21 December research update:** [Short Openings and Staircase Jumps](research/2026-12-21-short-openings/README.md) gives the conditional 152–164 claims, independent review, complete local reproduction instructions and unresolved external census dependencies. It does not replace the published manuscript or establish crossing existence.
 
 Revision 3 adds the splitting and restart lemmas, raises the run threshold from 75 to 81
 (so a counterexample needs at least 82 maximal odd runs), adds Corollary 9 (every
@@ -14,7 +16,7 @@ and its corrigendum; Terras 1976 and Lagarias 1985; Rozier--Terracol 2026; Hikaw
 | | |
 |---|---|
 | Zenodo concept DOI (all versions) | [10.5281/zenodo.24231555](https://doi.org/10.5281/zenodo.24231555) |
-| Zenodo v3 — current | [10.5281/zenodo.24247351](https://doi.org/10.5281/zenodo.24247351) (2026-11-15) |
+| Zenodo v3 — historical repository artifact | [10.5281/zenodo.24247351](https://doi.org/10.5281/zenodo.24247351) (2026-11-15) |
 | Zenodo v2 — attribution revision | [10.5281/zenodo.24238605](https://doi.org/10.5281/zenodo.24238605) (2026-11-15) |
 | Zenodo v1 — first release | [10.5281/zenodo.24231556](https://doi.org/10.5281/zenodo.24231556) (2026-11-14) |
 | Hexagon Math | **[2611.00459v2](https://hexagonmath.org/2611.00459v2)** — 12-page PDF states 81-run theorem; [v1](https://hexagonmath.org/2611.00459v1) is earlier |
@@ -26,7 +28,9 @@ and its corrigendum; Terras 1976 and Lagarias 1985; Rozier--Terracol 2026; Hikaw
 | `scripts/verify_crossing.py` | 51 checks, sha256 begins `f852c88311071a0d` (unchanged since v1) |
 | `scripts/verify_81_runs.py` | 31 checks, sha256 begins `ca338694ac39ff93` (new in v3) |
 
-**Important:** the internal `r2` package is historical and does not match the published 12-page Hexagon v2 PDF according to the external verification report. Use the [version guide](docs/VERSION_GUIDE.md) to choose the correct manuscript and checker.\n\nThe v3 record carries `note.pdf` only. The companion bundle
+**Important:** the internal `r2` package is historical and does not match the published 12-page Hexagon v2 PDF according to the external verification report. Use the [version guide](docs/VERSION_GUIDE.md) to choose the correct manuscript and checker.
+
+The v3 record carries `note.pdf` only. The companion bundle
 `packages/zenodo-package-r3.tar.gz` holds both verifiers and the TeX sources but has **not**
 been deposited; see the note in `research/EIGHTYONE_AUDIT.md`.
 
@@ -113,7 +117,9 @@ review.**
 
 ## Verification
 
-External verification should identify the exact source copy being checked. The current deposited manuscript states the 81-run theorem; the original checker includes the earlier 75-run arithmetic, whereas the second checker covers the 81-run certificate. See [version guide](docs/VERSION_GUIDE.md).\n\nRun `python3 scripts/verify_crossing.py` from the repository root. The verifier uses Python's standard library. It returns a nonzero exit code if any check fails. All numerical pass/fail comparisons use integer or rational arithmetic. The manuscript gives the arguments that apply to every word length.
+External verification should identify the exact source copy being checked. The current deposited manuscript states the 81-run theorem; the original checker includes the earlier 75-run arithmetic, whereas the second checker covers the 81-run certificate. See [version guide](docs/VERSION_GUIDE.md).
+
+Run `python3 scripts/verify_crossing.py` from the repository root. The verifier uses Python's standard library. It returns a nonzero exit code if any check fails. All numerical pass/fail comparisons use integer or rational arithmetic. The manuscript gives the arguments that apply to every word length.
 
 The checks cover the Farey inequalities, the 75-run bound, initial squares, the completed repeated-`110` example, and the three parity classes in the worked example. The verifier recomputes the finite weighted bracket count of Nikzad, Frinkle and Bagherzadeh, Appendix 1D, equation (164). Equation (153) supplies the shell coefficient `6719267/13693680`. Keeping it gives the safe inclusive descent cutoff `ρ ≤ 0.9441733669` on distinct high paths. Rounding the coefficient to one half and the count to three thirty-seconds gives the weaker exponential cutoff `0.9430895072…`. The paper derives why the distinct high path hypotheses hold for a shortest counterexample.
 

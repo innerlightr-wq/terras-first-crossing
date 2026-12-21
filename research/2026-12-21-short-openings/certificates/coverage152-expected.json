@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "seeds": 126363,
+  "max_drop": 230,
+  "coverage_leaf_sha256_uncompressed": "ffdbad07d8364269b10e842b4fa082d27ada99d614fc24f87e9e5da7fc7a3c7f",
+  "stats": {
+    "visited": 53255612,
+    "score_pruned": 52658558,
+    "leaves": 563233,
+    "transitions": 101192432,
+    "splits": {
+      "0": {
+        "new": 18334,
+        "total": 18334
+      },
+      "1": {
+        "new": 10629,
+        "total": 28963
+      },
+      "2": {
+        "new": 37096,
+        "total": 66059
+      },
+      "3": {
+        "new": 15048,
+        "total": 81107
+      },
+      "4": {
+        "new": 37263,
+        "total": 118370
+      },
+      "5": {
+        "new": 7993,
+        "total": 126363
+      }
+    }
+  }
+}

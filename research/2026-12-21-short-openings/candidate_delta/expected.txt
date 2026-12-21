@@ -1,0 +1,36 @@
+p 0 [(18335, {'leaves': 83953, 'nonempty': 451}), (18334, {'leaves': 83953, 'nonempty': 451})]
+p 1 [(28964, {'leaves': 177698, 'nonempty': 823}), (28963, {'leaves': 177697, 'nonempty': 823})]
+p 2 [(66063, {'leaves': 272400, 'nonempty': 1203}), (66059, {'leaves': 272397, 'nonempty': 1203})]
+p 3 [(81112, {'leaves': 367693, 'nonempty': 1768}), (81107, {'leaves': 367688, 'nonempty': 1768})]
+p 4 [(118378, {'leaves': 464796, 'nonempty': 2490}), (118370, {'leaves': 464790, 'nonempty': 2490})]
+p 5 [(126373, {'leaves': 563239, 'nonempty': 3265}), (126363, {'leaves': 563233, 'nonempty': 3265})]
+0 max first drop 230
+1 max first drop 230
+extra leaves under outward rounding 6
+(1, (13, 7), (13, 8), (9, 5), (32, 19)) score exact 5.0499993144488045 rounded 5.050001
+(2, (6, 3), (15, 9), (10, 6), (7, 4), (68, 40)) score exact 5.04999962470295 rounded 5.050003
+(2, (8, 4), (11, 7), (13, 8), (36, 21)) score exact 5.04999848881279 rounded 5.050001
+(3, (12, 7), (7, 4), (4, 2), (10, 6), (68, 40)) score exact 5.0499979221807045 rounded 5.050001
+(3, (23, 13), (5, 3), (5, 3), (46, 27)) score exact 5.049999524286091 rounded 5.050001
+(4, (9, 5), (3, 2), (9, 5), (5, 3), (58, 34)) score exact 5.0499983576535845 rounded 5.050001
+extra seeds under outward rounding 10
+28012868692111853631 drop 23 path (2, (6, 3), (6, 4), (5, 3), (5, 3), (7, 4)) score exact 5.051860381526861 target 5.0518613643947505 rounded 5.051863
+28017918920475244927 drop 40 path (4, (7, 4), (5, 3), (7, 4), (5, 3), (3, 2)) score exact 5.052590476175614 target 5.052591843854455 rounded 5.052593
+28056986795116319409 drop 2 path (0, (5, 3), (5, 3), (7, 4), (5, 3), (5, 3)) score exact 5.058242642949494 target 5.058242732865039 rounded 5.058244
+28124724292024760703 drop 21 path (2, (7, 4), (5, 3), (5, 3), (8, 5), (4, 2)) score exact 5.068036967693319 target 5.0680404779535815 rounded 5.068041
+28235466787203807615 drop 40 path (4, (7, 4), (5, 3), (6, 3), (6, 4), (5, 3)) score exact 5.084058532762724 target 5.084058588863408 rounded 5.084061
+28278118702116675279 drop 40 path (4, (4, 2), (8, 5), (7, 4), (5, 3), (5, 3)) score exact 5.0902250263302875 target 5.090227883699019 rounded 5.090228
+28279007208440559999 drop 21 path (2, (7, 4), (5, 3), (5, 3), (5, 3), (5, 3)) score exact 5.090354891298761 target 5.090356399792295 rounded 5.090358
+28449203379886520703 drop 32 path (3, (7, 4), (7, 4), (5, 3), (5, 3), (5, 3)) score exact 5.114973204978986 target 5.1149740603050144 rounded 5.114975
+28462662963431111039 drop 51 path (5, (7, 4), (7, 4), (5, 3), (7, 4), (5, 3)) score exact 5.116920573940401 target 5.116920892924857 rounded 5.116923
+28504997041046255999 drop 51 path (5, (7, 4), (5, 3), (4, 2), (8, 5), (7, 4)) score exact 5.123042926722799 target 5.123044214865619 rounded 5.123047
+forward 0 backward 5 seeds cumulative 18335 stats {'progressions': 83953, 'nonempty': 451, 'max_per_prog': 8749, 'max_steps': 170}
+forward 1 backward 4 seeds cumulative 28964 stats {'progressions': 93745, 'nonempty': 372, 'max_per_prog': 7175, 'max_steps': 159}
+forward 2 backward 3 seeds cumulative 66063 stats {'progressions': 94702, 'nonempty': 380, 'max_per_prog': 18544, 'max_steps': 184}
+forward 3 backward 2 seeds cumulative 81112 stats {'progressions': 95293, 'nonempty': 565, 'max_per_prog': 8932, 'max_steps': 197}
+forward 4 backward 1 seeds cumulative 118378 stats {'progressions': 97103, 'nonempty': 722, 'max_per_prog': 12061, 'max_steps': 230}
+forward 5 backward 0 seeds cumulative 126373 stats {'progressions': 98443, 'nonempty': 775, 'max_per_prog': 1617, 'max_steps': 176}
+undecided 0
+rounded 126373 sorted decimal integers with one LF each, SHA256 2bef023a75854e4864a23b10e8e89081cccad957a16c179c25a2f7156247e8e8
+exact 126363 sorted decimal integers with one LF each, SHA256 a8e7087f0fd41f50ea6bc57362ca1cea67ea9cb4bc53ad3fe77e16d1ef3d2fb2
+extras 10 sorted decimal integers with one LF each, SHA256 0eccee81dcbf521d0fbaf044360028e44c5df1baca35ea1b74de77e8eabdcbf2

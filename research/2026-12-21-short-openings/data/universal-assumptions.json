@@ -1,0 +1,264 @@
+{
+  "2": {
+    "647476": {
+      "B": 647493,
+      "src": "marshall_m133",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "1039710": {
+      "B": 1039730,
+      "src": "marshall_m133",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "1787745": {
+      "B": 1787762,
+      "src": "ext_b2_exact",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "2834057": {
+      "B": 2834142,
+      "src": "confirmed_entry",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "4491844": {
+      "B": 4491929,
+      "src": "confirmed_entry",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "7119356": {
+      "B": 7119442,
+      "src": "confirmed_entry",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "11283836": {
+      "B": 11283928,
+      "src": "confirmed_entry",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "17884335": {
+      "B": 17884421,
+      "src": "confirmed_entry",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "28370425": {
+      "B": 29079687,
+      "src": "new_b2_cert_160",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "45380950": {
+      "B": 46515475,
+      "src": "new_b2_cert_160",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "72590757": {
+      "B": 74405526,
+      "src": "new_b2_cert_160",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "116115198": {
+      "B": 119018080,
+      "src": "new_b2_cert_160",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "185774861": {
+      "B": 191039410,
+      "src": "new_b2_cert_162",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "298576123": {
+      "B": 312625532,
+      "src": "new_b2_cert_160",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "480399961": {
+      "B": 503691338,
+      "src": "new_b2_cert_162",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "775040504": {
+      "B": 821113661,
+      "src": "new_b2_cert_162",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "1255361203": {
+      "B": 1361056495,
+      "src": "new_b2_cert_162",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "1318043455": {
+      "B": 1613429226,
+      "src": "new_b2_cert_159",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "2261839048": {
+      "B": 2940446305,
+      "src": "new_b2_cert_159",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "4007723053": {
+      "B": 4863914255,
+      "src": "new_b2_cert_161",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "6852930497": {
+      "B": 8802932792,
+      "src": "new_b2_cert_161",
+      "status": "imported universal numerical assumption; not certified here"
+    }
+  },
+  "3": {
+    "2705": {
+      "B": 2728,
+      "src": "marshall_m133",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "4419": {
+      "B": 4440,
+      "src": "marshall_m133",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "5582": {
+      "B": 5604,
+      "src": "marshall_m133",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "7050": {
+      "B": 7075,
+      "src": "marshall_m133",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "8903": {
+      "B": 8929,
+      "src": "marshall_m133",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "11243": {
+      "B": 11268,
+      "src": "marshall_m133",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "14197": {
+      "B": 14227,
+      "src": "marshall_m133",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "17925": {
+      "B": 17956,
+      "src": "marshall_m133",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "22633": {
+      "B": 22660,
+      "src": "marshall_m133",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "28575": {
+      "B": 28602,
+      "src": "marshall_m133",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "36078": {
+      "B": 36106,
+      "src": "marshall_m133",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "56800": {
+      "B": 56828,
+      "src": "marshall_m133",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "90000": {
+      "B": 90031,
+      "src": "marshall_m133",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "142634": {
+      "B": 157048,
+      "src": "new_b3_cert_164(improves new_b3_cert_157)",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "234498": {
+      "B": 258098,
+      "src": "new_b3_cert_164",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "385473": {
+      "B": 424171,
+      "src": "new_b3_cert_164",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "633594": {
+      "B": 697104,
+      "src": "new_b3_cert_164",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "1041371": {
+      "B": 1275940,
+      "src": "new_b3_cert_164",
+      "status": "imported universal numerical assumption; not certified here"
+    }
+  },
+  "4": {
+    "138": {
+      "B": 156,
+      "src": "marshall_m133",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "564": {
+      "B": 590,
+      "src": "marshall_m133",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "598": {
+      "B": 622,
+      "src": "marshall_m133",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "960": {
+      "B": 985,
+      "src": "ext_b4_exact",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "1530": {
+      "B": 1925,
+      "src": "ext_b4_cert",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "2660": {
+      "B": 4960,
+      "src": "ext_b4_cert",
+      "status": "imported universal numerical assumption; not certified here"
+    }
+  },
+  "5": {
+    "193": {
+      "B": 217,
+      "src": "ext_b5_exact",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "229": {
+      "B": 254,
+      "src": "ext_b5_exact",
+      "status": "imported universal numerical assumption; not certified here"
+    },
+    "370": {
+      "B": 400,
+      "src": "ext_b5_exact",
+      "status": "imported universal numerical assumption; not certified here"
+    }
+  },
+  "6": {
+    "136": {
+      "B": 165,
+      "src": "ext_b6_exact",
+      "status": "imported universal numerical assumption; not certified here"
+    }
+  },
+  "7": {
+    "80": {
+      "B": 109,
+      "src": "ext_b7_exact_single",
+      "status": "imported universal numerical assumption; not certified here"
+    }
+  }
+}
