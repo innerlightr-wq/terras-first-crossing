@@ -1,0 +1,128 @@
+{
+  "status": "PASS",
+  "mode": "full",
+  "stages": [
+    {
+      "stage": "baseline-51",
+      "seconds": 0.83,
+      "stdout_sha256": "8d2fdd77d33573aabea06a7d1859c33eb4569dfb14ad6e45665fe8dd3620b38a",
+      "status": "PASS"
+    },
+    {
+      "stage": "baseline-31",
+      "seconds": 0.125,
+      "stdout_sha256": "172f699536b36818a08c9bd65c603da727f47f692faea5f5cd2ea8e4693a639d",
+      "status": "PASS"
+    },
+    {
+      "stage": "conditional-arithmetic",
+      "seconds": 0.181,
+      "stdout_sha256": "7ec8b325df9ffccf0649c010496a7bbeccb4f43684843fb45a285e8ac01170b6",
+      "status": "PASS"
+    },
+    {
+      "stage": "staircase-independent",
+      "seconds": 2.701,
+      "stdout_sha256": "ccf83613590a84469f71bb128e8f8942d7dff912223fa931b1c4889313639e0b",
+      "status": "PASS"
+    },
+    {
+      "stage": "referee-162",
+      "seconds": 0.06,
+      "stdout_sha256": "f1ecfbf6212c3a45d38c4ba9b8ab24f98f881bc5455b5fcf91b8162eecfb6f20",
+      "status": "PASS"
+    },
+    {
+      "stage": "ordered-tail-and-controls",
+      "seconds": 0.261,
+      "stdout_sha256": "321dc7093da8b83db6e6f4f4ac0ef87c459cb96a089d3f92bcdf24ce29eefc3e",
+      "status": "PASS"
+    },
+    {
+      "stage": "symbolic-101-bit-domain",
+      "seconds": 0.052,
+      "stdout_sha256": "2d665161118356f88f7cd72ef7be587ee45d6d1e7df26c12fa737b538c581a10",
+      "status": "PASS"
+    },
+    {
+      "stage": "higher-independent",
+      "seconds": 1.419,
+      "stdout_sha256": "389b95f3e9005e215e5f3b8273d4ec00e8bf825222aa2e92a7c22952ee08a68b",
+      "status": "PASS"
+    },
+    {
+      "stage": "separation",
+      "seconds": 0.038,
+      "stdout_sha256": "5506548810676682210ff5e7a30763ffeafdfe965c89add413858b80a11c6ca8",
+      "status": "PASS"
+    },
+    {
+      "stage": "primitivity",
+      "seconds": 1.397,
+      "stdout_sha256": "b9e82be0f6df4c0ec7a1251e1ed6fe5ab36f97fc80e670a060da15d28f3cdab1",
+      "status": "PASS"
+    },
+    {
+      "stage": "rational-control",
+      "seconds": 0.038,
+      "stdout_sha256": "dd0f6f635bae96561f986394eeb7da5f56b2a94b48ad1316b2ba53856f488578",
+      "status": "PASS"
+    },
+    {
+      "stage": "reduction152",
+      "seconds": 0.046,
+      "stdout_sha256": "1412d5a38c8608d95adbd130804b8fb583f184d4d5f96a96ed425e6cc5340aba",
+      "status": "PASS"
+    },
+    {
+      "stage": "earlier-supplied",
+      "seconds": 10.643,
+      "stdout_sha256": "f7fee6a9390aea1ad6e0cb2c20c1ad61615ed34c35044b18b95c90e70ee2c4e8",
+      "status": "PASS"
+    },
+    {
+      "stage": "eight-full",
+      "seconds": 117.336,
+      "stdout_sha256": "e171cf79c825b9fef057db8dd09af338bac7642b7fae873216514390bbada959",
+      "status": "PASS"
+    },
+    {
+      "stage": "seven-supplied",
+      "seconds": 24.312,
+      "stdout_sha256": "66840591c773bb11b0134b8db5ae6d38d2ce092aea8ee11a08b6be5fa8d452d8",
+      "status": "PASS"
+    },
+    {
+      "stage": "generate-coverage152",
+      "seconds": 154.136,
+      "stdout_sha256": "093004ac62fe8047bb8f83cd9dc9aaa494c0f66fcd3929ee5f1b6ec08defd8aa",
+      "status": "PASS"
+    },
+    {
+      "stage": "candidate-sets152",
+      "seconds": 27.641,
+      "stdout_sha256": "4edcd79589d194074e062b2fabc82e2cc473073bf95371ee8788be862072630c",
+      "status": "PASS"
+    },
+    {
+      "stage": "verify-coverage152",
+      "seconds": 84.543,
+      "stdout_sha256": "9d245ed56233a1845e4ba0e9882a6cd37474ddd04df0b3e37bae0baa932f26bc",
+      "status": "PASS"
+    },
+    {
+      "stage": "seven-independent-full",
+      "seconds": 584.957,
+      "stdout_sha256": "ac75469ba75bdb1a4984d37c5471a4998ef7294e2c08a599330b4efddc4afe1b",
+      "status": "PASS"
+    }
+  ],
+  "scope": "Local arithmetic, controls and indicated finite searches; external censuses remain imported.",
+  "tested_commit": "4bc055be268216d6292df24ab8f798aab6693bc7",
+  "environment": {
+    "system": "Linux x86_64",
+    "python": "3.14.7",
+    "compiler": "GCC 16.2.1 20260810",
+    "arithmetic": "Python integers, GMP and explicitly bounded unsigned 128-bit integers"
+  }
+}

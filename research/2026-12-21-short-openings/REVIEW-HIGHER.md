@@ -70,7 +70,7 @@ The transfer margin is exactly `224.025-224.015=1/100`: `126.3-7+0.585*179=224.0
 
 ## Additional independent checks
 
-`independent_higher.py` checks the universal score- 109 complement, the exact 0.01 return margin, 16,384 complete literal inverse-residue/window-inequality controls, and the unique return count pair using an exact Euclidean determinant basis with rational logarithm enclosures. It recomputes return caps independently of the supplied arithmetic script. `check_external_hits.py` checks the external witness contents without importing any upstream Python module.
+`independent_higher.py` checks the universal score-109 complement, the exact 0.01 return margin, 16,384 complete literal inverse-residue/window-inequality controls, and the unique return count pair using an exact Euclidean determinant basis with rational logarithm enclosures. It recomputes return caps independently of the supplied arithmetic script. `check_external_hits.py` checks the external witness contents without importing any upstream Python module.
 
 The external supplement and papers must not be copied into the public repository. Original checker code and numerical outputs can be curated separately. No full production-replay claim should be attached to the external census merely because its manifest, code domain, and archived witnesses have been checked.
 

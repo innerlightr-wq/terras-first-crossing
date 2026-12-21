@@ -16,7 +16,7 @@ Only if $y>n$ does integrality give $\log(y/n)\ge\log(1+1/n)>\log(1+c_0/n)$, per
 
 ## Why a finite observed descent is relevant
 
-A drop at time $t$ contradicts a putative failure only when $t\le k$; a drop after $k$ does not automatically do so. In the 152 branch the independently forced $k=630118245525664765$ is much greater than 230, so every certified drop occurs before the hypothetical crossing. This does not require a candidate's observed word to realize the entire hypothetical word. If direct iteration instead has its actual crossing before the observed drop, it cannot realize the forced 152 configuration, whose first crossing is fixed at that huge $k$. In other finite scans one must compare the actual crossing or use an independently proved lower bound; no generic “eventual descent implies descent at the first crossing” inference is made.
+A drop at time $t$ contradicts a putative failure only when $t\le k$; a drop after $k$ does not automatically do so. In the 152 branch the independently forced $k=630118245525664765$ is much greater than 230, so every certified drop occurs before the hypothetical crossing. The coarser bound $k=\sum_i(a_i+b_i)\ge2s=304$ already suffices: a candidate whose actual crossing occurs by step 230 cannot belong to this 152-rise branch. This does not require a candidate's observed word to realize the entire hypothetical word. If direct iteration instead has its actual crossing before the observed drop, it cannot realize the forced 152 configuration, whose first crossing is fixed at that huge $k$. In other finite scans one must compare the actual crossing or use an independently proved lower bound; no generic “eventual descent implies descent at the first crossing” inference is made.
 
 For the seven-block return tests, the contradiction is different: a hypothetical nontrivial cycle under consideration has every state greater than $R$. Reaching $R$ or below at any time excludes cycle membership, regardless of the relative timing of its displayed crossing.
 
@@ -37,7 +37,7 @@ A forward affine prefix is $(P_fn+C_f)/H_f$ and imposes odd endpoint congruence 
 
 The integer-ceiling search and independent rational score comparison produce 126,363 seeds, all dropping within 230 steps. The upward six-decimal variant has 126,373 seeds; ten extras drop within 51 steps. Counts 563,233 and 563,239 refer to progression leaves, not seeds. `coverage152/verify_coverage.py` independently traverses every finite child choice and reconstructs every progression. Empty internal subtrees are permitted only after checking that all their descendants are pruned; missing eligible terminal leaves fail. See `certificates/seeds152.json` for Linux sorted-decimal/LF hashes. The finite coverage proof, not just agreement of survivor counts, is essential.
 
-The full reduction and score-margin derivation are given in [PROOF- 152.md](PROOF-152.md). The earlier 152 assumptions remain identified in the ledger; code agreement does not reprove their upstream inputs.
+The full reduction and score-margin derivation are given in [PROOF-152.md](PROOF-152.md). The earlier 152 assumptions remain identified in the ledger; code agreement does not reprove their upstream inputs.
 
 ## Ordered restart and the new 162 route
 
@@ -67,7 +67,7 @@ The universal $B_6(136)\le165$ then gives $H_{14}<133.5-6+0.585(165)=224.025$. A
 
 $$d\le204353884729298299958,\qquad R\Lambda>8.030764,$$
 
-contradicting the uncancelled upper bound. This excludes both returns and strict overshoots without a cycle-only input. See [REVIEW- 162.md](REVIEW-162.md) and [REFEREE- 162.md](REFEREE-162.md) for full applicability and partial-block checks.
+contradicting the uncancelled upper bound. This excludes both returns and strict overshoots without a cycle-only input. See [REVIEW-162.md](REVIEW-162.md) and [REFEREE-162.md](REFEREE-162.md) for full applicability and partial-block checks.
 
 ## 163 and 164: retain the external boundaries
 

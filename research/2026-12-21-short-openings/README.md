@@ -12,7 +12,7 @@ For the shortcut map $T(x)=(3x+1)/2$ on odd inputs and $x/2$ otherwise, take an 
 |163; strict overshoot at 164 |Conditional deductions additionally importing the universal nine-complete-block census from rStation 206 §7.2. Its production computation was not rerun here. |
 |Exact return at 164 |Additionally imports the separately supported cycle-only cap $B_7^{\rm cyc}(131)\le179$ and convergence through $2^{71}$. Without this cap, retain only the count-pair reduction. No full 166-minimum exclusion is assumed. |
 
-See [PROOF.md](PROOF.md), [DEPENDENCIES.md](DEPENDENCIES.md), [REVIEW- 162.md](REVIEW-162.md), [REFEREE- 162.md](REFEREE-162.md) and [REVIEW-HIGHER.md](REVIEW-HIGHER.md). The [López–Stoll staircase connection](STAIRCASE.md) interprets the logarithmic gap; it supplies no new descent premise. [SOURCES.md](SOURCES.md) gives precise attribution and version/hash distinctions.
+See [PROOF.md](PROOF.md), [DEPENDENCIES.md](DEPENDENCIES.md), [REVIEW-162.md](REVIEW-162.md), [REFEREE-162.md](REFEREE-162.md) and [REVIEW-HIGHER.md](REVIEW-HIGHER.md). The [López–Stoll staircase connection](STAIRCASE.md) interprets the logarithmic gap; it supplies no new descent premise. [SOURCES.md](SOURCES.md) gives precise attribution and version/hash distinctions.
 
 ## Reproduce
 
@@ -27,6 +27,6 @@ Quick mode checks both unchanged baseline verifiers, exact conditional arithmeti
 
 Requirements: 64-bit Linux, Python 3.9+, GNU C++17 with OpenMP and unsigned 128-bit integers, and GMP C++ headers/libraries. Checkers need no network. External censuses are not silently downloaded or run. Numerical source rows are named assumptions, not certified by their presence in data/.
 
-The original author-supplied notes are retained as review sources in `Terras-Short-Openings.tex`, `earlier/Paradoxical-First-Crossings.tex` and the [companion staircase source](earlier/Staircase-First-Crossing.tex). The reviewed scope is governed by the ledger and proofs here. Search notes are [eight/README.md](eight/README.md) and [seven/ENDPOINT 7.md](seven/ENDPOINT7.md). No third-party papers or supplements are redistributed.
+The original author-supplied notes are retained as review sources in `Terras-Short-Openings.tex`, `earlier/Paradoxical-First-Crossings.tex` and the [companion staircase source](earlier/Staircase-First-Crossing.tex). The reviewed scope is governed by the ledger and proofs here. Search notes are [eight/README.md](eight/README.md) and [seven/ENDPOINT7.md](seven/ENDPOINT7.md). No third-party papers or supplements are redistributed.
 
 These deductions do not prove crossing existence, Terras's conjecture, exclusion of divergence or Collatz. No Lean formalization or priority claim is made. AI assistance: the author-supplied drafts used Claude; this review, independent implementations and editorial consolidation used OpenAI Codex under the author's direction. Automated independent reconstructions are not human peer review. Existing repository licensing applies without modification.
