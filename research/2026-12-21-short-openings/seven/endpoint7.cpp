@@ -120,4 +120,3 @@ int main(int argc,char **argv){
  }
  fprintf(stderr,"entries each side %lld, matched %lld, exact candidates %lld\n",total,matches,exacts);
 }
-

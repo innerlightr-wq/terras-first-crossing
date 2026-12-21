@@ -78,4 +78,3 @@ Here \(n\) is minimal because it is the first-crossing seed. Here we use twelve 
 By the external case A endpoint result, \(x_9<2^{130}\) from this \(n\), hence \(H(x_9)\le130\). The second search and the cycle-only seven-rise cap give \(H(x_{16})<224.025\). Replace the first eleven rises of \(D_2\) by these sixteen, costing at most \(C(75,9)+179\), where \(C(h,s)=\lceil h\sum_{j<s}(317/200)^j\rceil\). The resulting bound extends from 151 rises through 163, leaving the last rise entering \(n\) for the usual terminal estimate. The same gap contradiction applies.
 
 This last section is a transfer conditional on the separately supplied piece bounds, crossing and record inputs, lower gaps, count estimates, and terminal argument. The two search programs alone do not verify those inputs. They address a return to the seed. A strict overshoot should use only hypotheses proved for the finite crossing itself.
-
